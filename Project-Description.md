@@ -1,3 +1,5 @@
+![](https://www.giss.nasa.gov/tools/modelE/gfx/modele_200x200.png)
+
 GISS GCM ModelE
 
 Since 2004, the GISS series of coupled atmosphere-ocean models have used a framework called ModelE, which provides the ability to simulate many different configurations of Earth System Models — including interactive atmospheric chemistry, aerosols, carbon cycle and other tracers, as well as the standard atmosphere, ocean, sea ice and land surface components. As the model has developed, we have used different version numbers to denote progress, as documented below.
